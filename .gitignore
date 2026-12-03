@@ -1,0 +1,5 @@
+# ignore app cache folder
+.cache/
+*.log
+*password*.txt
+__pycache__/

@@ -1,0 +1,3 @@
+# The caster uses only the Python standard library.
+# A mount point with "source": "serial" additionally needs pyserial; uncomment:
+# pyserial

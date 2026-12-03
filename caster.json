@@ -1,0 +1,33 @@
+{
+  "_comment": "Edit, then restart the app. See README.md for every option.",
+
+  "port": 2101,
+
+  "caster": {
+    "identifier": "UNO Q Caster",
+    "operator": "",
+    "country": "USA",
+    "host": "",
+    "lat": null,
+    "lon": null
+  },
+
+  "client_auth": "email",
+  "users": {},
+
+  "rate_limit": { "connections_per_minute": 30, "ban_minutes": 5 },
+  "dynamic_mounts": { "enabled": false, "password": "" },
+
+  "mountpoints": {
+    "MyBase": {
+      "source": "bridge",
+      "identifier": "My Base",
+      "format": "RTCM 3.3",
+      "generator": "simpleRTK2B ZED-F9P"
+    }
+  },
+
+  "uplinks": [],
+
+  "status_page": true
+}

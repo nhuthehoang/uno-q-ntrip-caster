@@ -1,0 +1,6 @@
+name: UNO Q NTRIP Caster
+description: A self-hosted NTRIP caster running on the UNO Q. Serves the simpleRTK2B's RTCM3 to rovers on port 2101, accepts remote bases, and can optionally forward to another caster.
+ports:
+- 2101
+bricks: []
+icon: 📡
